@@ -1,0 +1,27 @@
+.typewriter {
+  width: 100%;
+  text-align: center;
+  font-family: monospace; /* Используем моноширинный шрифт для равномерного распределения символов */
+  overflow: hidden; /* Скрывает текст, который выходит за пределы элемента */
+  white-space: nowrap; /* Не допускает перенос строк */
+  margin: 0 auto; /* Центрирует элемент по горизонтали */
+  animation: typinh 5s steps(60); /* Запускает анимацию */;
+  white-space: nowrap
+}
+
+@keyframes typinh {
+  0% { width: 0; }
+  100% { width: 100%; }
+}
+
+
+
+.text {
+  text-align: center;
+  width: 100%;
+  font-family: monospace; /* Используем моноширинный шрифт для равномерного распределения символов */
+  overflow: hidden; /* Скрывает текст, который выходит за пределы элемента */
+  margin: 0 ; /* Центрирует элемент по горизонтали */
+  animation: typinh 2s steps(60); /* Запускает анимацию */;
+  white-space: nowrap
+}
